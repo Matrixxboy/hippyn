@@ -1,0 +1,9 @@
+hippyn==0.2.0
+pillow>=10.0.0
+# In-process Memory also needs:
+#   pip install "hippyn[local]"
+# or
+#   pip install "hippyn[memory]"
+# hnswlib is compiled from source. On Windows that requires Microsoft C++ Build Tools.
+# HuggingFace models additionally need [memory] / [embeddings] (downloads torch).
+
